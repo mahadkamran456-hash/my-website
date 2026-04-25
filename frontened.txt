@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO -->
+    <meta name="description" content="Modern professional website for business">
+    <meta name="keywords" content="web design, modern website, business">
+    
+    <title>ProWeb - Modern Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="glass">
+    <nav class="navbar">
+        <h1 class="logo">ProWeb</h1>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Hero -->
+<section id="home" class="hero">
+    <h2>Build Your Dream Website</h2>
+    <p>Modern, fast & professional websites for your business</p>
+    <a href="#contact" class="btn">Get Started</a>
+</section>
+
+<!-- Services -->
+<section id="services" class="section hidden">
+    <h2>Our Services</h2>
+    <div class="cards">
+        <div class="card">Web Design</div>
+        <div class="card">Development</div>
+        <div class="card">SEO Optimization</div>
+    </div>
+</section>
+
+<!-- Pricing -->
+<section id="pricing" class="section hidden">
+    <h2>Pricing</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Basic</h3>
+            <p>$50</p>
+            <p>Simple Website</p>
+        </div>
+        <div class="card">
+            <h3>Standard</h3>
+            <p>$100</p>
+            <p>Modern + Responsive</p>
+        </div>
+        <div class="card">
+            <h3>Premium</h3>
+            <p>$200</p>
+            <p>Full Business Website</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section hidden">
+    <h2>Contact Us</h2>
+    <form action="https://formspree.io/f/yourID" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message"></textarea>
+        <button class="btn">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 ProWeb | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
